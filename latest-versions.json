@@ -1,12 +1,12 @@
 ﻿{
     "channels":  {
                      "beta":  {
-                                  "version":  "159.0.4402.36",
+                                  "version":  "159.0.4402.43",
                                   "name":  "Microsoft Edge Beta",
-                                  "published_at":  "2026-12-02T14:58:33Z",
-                                  "chromeNext":  "v1.0.8",
-                                  "download_url":  "https://github.com/bibicadotnet/edge-portable-chrome-next-mini/releases/download/edge-beta-portable-x64_159.0.4402.36_v1.0.8/edge-beta-portable-x64_159.0.4402.36_v1.0.8.zip",
-                                  "tag_name":  "edge-beta-portable-x64_159.0.4402.36_v1.0.8"
+                                  "published_at":  "2026-12-05T01:32:40Z",
+                                  "chromeNext":  "v1.0.9",
+                                  "download_url":  "https://github.com/bibicadotnet/edge-portable-chrome-next-mini/releases/download/edge-beta-portable-x64_159.0.4402.43_v1.0.9/edge-beta-portable-x64_159.0.4402.43_v1.0.9.zip",
+                                  "tag_name":  "edge-beta-portable-x64_159.0.4402.43_v1.0.9"
                               },
                      "stable":  {
                                     "version":  "158.0.4370.61",
@@ -33,5 +33,5 @@
                                     "tag_name":  "edge-canary-portable-x64_160.0.4442.0_v1.0.9"
                                 }
                  },
-    "last_updated":  "2026-12-04T18:44:03Z"
+    "last_updated":  "2026-12-05T01:33:14Z"
 }
