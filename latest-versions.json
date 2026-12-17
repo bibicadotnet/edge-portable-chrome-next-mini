@@ -9,20 +9,20 @@
                                   "tag_name":  "edge-beta-portable-x64_160.0.4443.21_v1.1.3"
                               },
                      "dev":  {
-                                 "version":  "161.0.4451.0",
+                                 "version":  "161.0.4465.0",
                                  "name":  "Microsoft Edge Developer",
-                                 "published_at":  "2026-12-10T11:03:35Z",
-                                 "chromeNext":  "v1.1.2",
-                                 "download_url":  "https://github.com/bibicadotnet/edge-portable-chrome-next-mini/releases/download/edge-dev-portable-x64_161.0.4451.0_v1.1.2/edge-dev-portable-x64_161.0.4451.0_v1.1.2.zip",
-                                 "tag_name":  "edge-dev-portable-x64_161.0.4451.0_v1.1.2"
+                                 "published_at":  "2026-12-17T16:17:57Z",
+                                 "chromeNext":  "v1.1.3",
+                                 "download_url":  "https://github.com/bibicadotnet/edge-portable-chrome-next-mini/releases/download/edge-dev-portable-x64_161.0.4465.0_v1.1.3/edge-dev-portable-x64_161.0.4465.0_v1.1.3.zip",
+                                 "tag_name":  "edge-dev-portable-x64_161.0.4465.0_v1.1.3"
                              },
                      "canary":  {
-                                    "version":  "161.0.4468.0",
+                                    "version":  "161.0.4469.0",
                                     "name":  "Microsoft Edge Canary",
-                                    "published_at":  "2026-12-16T22:54:48Z",
+                                    "published_at":  "2026-12-17T16:19:43Z",
                                     "chromeNext":  "v1.1.3",
-                                    "download_url":  "https://github.com/bibicadotnet/edge-portable-chrome-next-mini/releases/download/edge-canary-portable-x64_161.0.4468.0_v1.1.3/edge-canary-portable-x64_161.0.4468.0_v1.1.3.zip",
-                                    "tag_name":  "edge-canary-portable-x64_161.0.4468.0_v1.1.3"
+                                    "download_url":  "https://github.com/bibicadotnet/edge-portable-chrome-next-mini/releases/download/edge-canary-portable-x64_161.0.4469.0_v1.1.3/edge-canary-portable-x64_161.0.4469.0_v1.1.3.zip",
+                                    "tag_name":  "edge-canary-portable-x64_161.0.4469.0_v1.1.3"
                                 },
                      "stable":  {
                                     "version":  "159.0.4402.55",
@@ -33,5 +33,5 @@
                                     "tag_name":  "edge-stable-portable-x64_159.0.4402.55_v1.1.3"
                                 }
                  },
-    "last_updated":  "2026-12-16T22:55:23Z"
+    "last_updated":  "2026-12-17T16:20:18Z"
 }
