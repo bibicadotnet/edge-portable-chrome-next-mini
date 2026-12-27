@@ -2,11 +2,13 @@
 
 No installation required. Keeps all history, cookies, extensions, and settings intact even when moved to another folder or device.
 
+> **Security note:** Passwords and cookies are not tied to your Windows account. Anyone who copies the `Data` folder may be able to read them, so keep it private.
+
 ---
 
 ## Registry Isolation & Multi-Version Support
 
-Microsoft Edge Multi Portable v2 configures the registry in a separate branch: `[HKEY_CURRENT_USER\SOFTWARE\Policies\Microsoft\Edge_Portable]`. It operates completely independently without sharing policy branches or modifying the original installed Edge settings.
+Microsoft Edge Multi Portable v2 configures the registry in a separate branch: `[HKEY_CURRENT_USER\SOFTWARE\Policies\Microsoft\Edge_Portable]`. It does not share policy branches with, or modify the settings of, the installed Edge.
 
 This architecture allows you to run multiple Edge versions simultaneously (such as installed Edge alongside Portable builds, or different Portable releases like v110, v138, v148).
 
@@ -15,7 +17,16 @@ This architecture allows you to run multiple Edge versions simultaneously (such 
 2. Run `update.bat` to update to the latest configuration files.
 3. Run `debloat.reg` or `debloater-gui.bat` to apply registry settings to the new isolated branch.
 
-> **Technical note:** Sharing a single registry branch across different browser versions can cause policy conflicts. By setting `policy_key=Portable` in `chrome++.ini`, each portable build points to its own dedicated registry branch.
+> **Technical note:** With the default `policy_key=Portable`, all portable copies share `Policies\Microsoft\Edge_Portable`. To give a copy its own policies, set a different `policy_key` in its `chrome++.ini` and apply your registry settings to that branch.
+
+---
+
+## AppContainer Permissions
+
+Edge's renderer AppContainer needs read access to the browser files. Without it, pages may stay blank. On startup, `version.dll` grants Read & Execute to `ALL APPLICATION PACKAGES` and `ALL RESTRICTED APPLICATION PACKAGES` where missing.
+
+- If access is denied and UAC is set to "Never notify", it runs `icacls` with administrator rights.
+- If permissions still cannot be granted, the renderer AppContainer is disabled for that session so pages still load (weaker isolation).
 
 ---
 
