@@ -25,13 +25,13 @@
                                  "tag_name":  "edge-dev-portable-x64_161.0.4469.28_v1.1.5"
                              },
                      "canary":  {
-                                    "version":  "162.0.4497.0",
+                                    "version":  "162.0.4498.0",
                                     "name":  "Microsoft Edge Canary",
-                                    "published_at":  "2026-12-31T07:44:08Z",
+                                    "published_at":  "2026-12-31T21:47:39Z",
                                     "chromeNext":  "v1.1.5",
-                                    "download_url":  "https://github.com/bibicadotnet/edge-portable-chrome-next-mini/releases/download/edge-canary-portable-x64_162.0.4497.0_v1.1.5/edge-canary-portable-x64_162.0.4497.0_v1.1.5.zip",
-                                    "tag_name":  "edge-canary-portable-x64_162.0.4497.0_v1.1.5"
+                                    "download_url":  "https://github.com/bibicadotnet/edge-portable-chrome-next-mini/releases/download/edge-canary-portable-x64_162.0.4498.0_v1.1.5/edge-canary-portable-x64_162.0.4498.0_v1.1.5.zip",
+                                    "tag_name":  "edge-canary-portable-x64_162.0.4498.0_v1.1.5"
                                 }
                  },
-    "last_updated":  "2026-12-31T07:44:42Z"
+    "last_updated":  "2026-12-31T21:48:15Z"
 }
