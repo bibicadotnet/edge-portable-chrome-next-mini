@@ -33,10 +33,12 @@ echo.
 echo if ^(-not $channelInfo^) { throw "{CHANNEL} channel not found" }
 echo.
 echo $latestVersion = $channelInfo.version
+echo $chromePlusVersion = $channelInfo.chromeNext
 echo $downloadUrl = $channelInfo.download_url
 echo.
 echo Write-Host "Current version: $currentVersion" -ForegroundColor Yellow
-echo Write-Host "Latest version: $latestVersion" -ForegroundColor Yellow
+echo Write-Host "Latest version: $latestVersion " -ForegroundColor Yellow -NoNewline
+echo Write-Host " (Chrome++ Next Mini: $chromePlusVersion)" -ForegroundColor Gray
 echo Write-Host
 echo.
 echo $confirm = Read-Host "Do you want to update? (y/N)"
@@ -71,7 +73,7 @@ echo $fp = Join-Path $PSScriptRoot $f
 echo if ^(Test-Path $fp^) { Remove-Item $fp -Force }
 echo }
 echo.
-echo if ^($currentVersion -ne "Not installed"^) {
+echo if ^($currentVersion -match "^\d+(\.\d+){3}$"^) {
 echo $versionDir = Join-Path $PSScriptRoot $currentVersion
 echo if ^(Test-Path $versionDir^) {
 echo Remove-Item $versionDir -Recurse -Force
@@ -116,5 +118,4 @@ echo }
 echo.
 echo Read-Host "Press Enter to exit"
 ) > "%~dp0edge_{CHANNEL}_update.ps1"
-powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0edge_{CHANNEL}_update.ps1"
-del "%~dp0edge_{CHANNEL}_update.ps1" 2>nul
+powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0edge_{CHANNEL}_update.ps1" & del "%~dp0edge_{CHANNEL}_update.ps1" 2>nul & exit /b
